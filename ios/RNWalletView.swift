@@ -21,6 +21,8 @@ class RNWalletView: ExpoView {
     private func createButton() {
         buttonView?.removeFromSuperview()
         buttonView = PKAddPassButton(addPassButtonStyle: style.toPkAddPassButtonStyle())
+
+        clipsToBounds = true
         
         buttonView!.addTarget(self, action: #selector(onPkAddPassButtonPress), for: .touchUpInside)
         
