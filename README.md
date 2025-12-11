@@ -25,7 +25,7 @@ You will need to install [Expo Modules](https://docs.expo.dev/bare/installing-ex
 
 ```tsx
 import { Alert, Button, StyleSheet, View } from 'react-native';
-import * as RNWallet from 'react-native-wallet';
+import * as RNWallet from '@premieroctet/react-native-wallet';
 
 export default function App() {
   const onAdd = async () => {
